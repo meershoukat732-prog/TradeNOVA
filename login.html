@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - TradeNova</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .login-box { max-width:300px; margin:50px auto; padding:20px; background:white; border-radius:10px; text-align:center; box-shadow: 0px 4px 10px rgba(0,0,0,0.1); }
+        .login-box input { width:100%; padding:10px; margin:10px 0; border: 1px solid #ccc; border-radius: 5px; }
+        .login-box button { padding:10px; width:100%; background:blue; color:white; border:none; cursor:pointer; border-radius: 5px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>TradeNova</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<div class="login-box">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Enter Username">
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="login()">Login</button>
+</div>
+
+<footer>
+    <p>© 2026 TradeNova</p>
+</footer>
+
+<script>
+function login(){
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+    if(user === "admin" && pass === "1234"){
+        alert("Login Successful ✅");
+        window.location.href = "index.html"; // Login ke baad home par bhej dega
+    } else {
+        alert("Wrong Username or Password ❌");
+    }
+}
+</script>
+</body>
+</html>

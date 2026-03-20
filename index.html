@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TradeNova - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <h1>TradeNova</h1>
+    <nav>
+        <a href="index.html"><i class="fa fa-home"></i> Home</a>
+        <a href="cart.html"><i class="fa fa-cart-shopping"></i> Cart (<span id="cart-count">0</span>)</a>
+        <a href="login.html"><i class="fa fa-user"></i> Login</a>
+        <a href="#" onclick="toggleDarkMode()"><i class="fa fa-moon"></i> Dark</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Welcome to TradeNova</h2>
+    <p>Buy, Sell & Trade Easily</p>
+    <button onclick="start()">Start Trading</button>
+</section>
+
+<section class="products">
+    <h2>Our Products</h2>
+    <div class="product-container">
+        <div class="card">
+            <img src="bitcoin.jpg" alt="Bitcoin">
+            <h3>Bitcoin</h3>
+            <p>$60,000</p>
+            <button onclick="buyItem('Bitcoin', 60000)">Buy</button>
+        </div>
+        <div class="card">
+            <img src="ethereum.jpg" alt="Ethereum">
+            <h3>Ethereum</h3>
+            <p>$3,000</p>
+            <button onclick="buyItem('Ethereum', 3000)">Buy</button>
+        </div>
+        <div class="card">
+            <img src="gold.jpg" alt="Gold">
+            <h3>Gold</h3>
+            <p>$2,000</p>
+            <button onclick="buyItem('Gold', 2000)">Buy</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 TradeNova</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
